@@ -1,0 +1,25 @@
+{
+ "name": "Venta en Ruta",
+ "short_name": "Venta en Ruta",
+ "description": "Control de ventas El Chuche",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#fff3de",
+ "theme_color": "#1f7a6e",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
